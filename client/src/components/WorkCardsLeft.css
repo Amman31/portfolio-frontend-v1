@@ -1,0 +1,63 @@
+.work-component {
+    display: flex;
+    align-items: center;
+}
+
+.w-line {
+    width: 150px;
+    height: 4px;
+    background-color: rgb(46, 82, 70);
+    transition: all 0.3s ease;
+}
+
+.w-line.triggered {
+    background-color: rgb(0, 215, 165);
+}
+
+.w-card h2,
+.w-card h3,
+.w-card h4,
+.w-card p {
+    font-family: 'Space Grotesk', sans-serif;
+    color: rgb(168, 243, 218);
+    margin: 0;
+}
+
+.w-card p {
+    color: rgba(168, 243, 218, 0.664);
+}
+
+.w-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    z-index: 10;
+    box-sizing: border-box;
+    padding: 20px 30px;
+    width: 400px;
+    height: 220px;
+    border-radius: 10px;
+    background: linear-gradient(116.62deg, rgb(11, 35, 38) 1.01%, rgb(0, 22, 27) 109.92%),
+        linear-gradient(312.1deg, rgb(78, 230, 247) -28.03%, rgb(11, 35, 38) 82.5%);
+    box-shadow: 0px 0px 10px rgb(25, 255, 178);
+    transition: all 0.3s ease;
+}
+
+.w-card.triggered {
+    background: linear-gradient(116.62deg, rgb(7, 53, 59) 1.01%, rgb(0, 155, 124) 109.92%);
+    transform: scale(1.09);
+    border: 1px solid rgb(0, 215, 165);
+    box-shadow: 0px 0px 200px rgba(25, 255, 178, 0.3);
+}
+
+@media screen and (max-width: 1160px) {
+    .w-line {
+        width: 40px;
+    }
+}
+
+@media screen and (max-width: 940px) {
+    .w-line {
+        width: 0px;
+    }
+}

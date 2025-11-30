@@ -1,0 +1,13 @@
+.sectionHeadingText {
+    font-family: 'Poppins', sans-serif;
+    margin-top: 20px;
+    margin-bottom: 0;
+    color: rgb(236, 200, 232);
+    font-size: 1.9rem;
+}
+
+@media screen and (max-width: 500px) {
+    .headingText-main {
+        transform: scale(0.7);
+    }
+}

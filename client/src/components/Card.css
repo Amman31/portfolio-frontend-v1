@@ -1,0 +1,160 @@
+.cardf {
+    position: relative;
+    width: 310px;
+    height: 416px;
+    border-radius: 15px;
+    display: flex;
+    filter: brightness(1.1);
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    z-index: 1;
+}
+
+.cardf:nth-child(2) {
+    position: absolute;
+    filter: blur(20px);
+    z-index: -1;
+}
+
+.content {
+    width: 304px;
+    height: 410px;
+    border-radius: 15px;
+}
+
+.imageContainer {
+    position: relative;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin: 20px 20px 13px 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+    height: 180px;
+}
+
+.titleImage {
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+}
+
+.titleImage:hover {
+    cursor: zoom-in;
+    filter: brightness(0.2);
+}
+
+.hoverText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    background: rgba(0, 0, 0, 0.7);
+    color: aliceblue;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.imageContainer:hover .hoverText {
+    opacity: 1;
+    z-index: 2;
+}
+
+.textsContainer {
+    color: aliceblue;
+    font-size: 0.8rem;
+    font-family: 'Space Grotesk', sans-serif;
+    padding: 0px 24px 15px 24px;
+}
+
+h2,
+p {
+    margin: 0;
+}
+
+.categoryName {
+    padding: 0;
+    opacity: 0.7;
+}
+
+.titleText {
+    text-overflow: ellipsis;
+    font-size: 1.2rem;
+    margin: 6px 0px 8px 0px;
+}
+
+.descriptionContainer {
+    box-sizing: border-box;
+    line-break: auto;
+    max-height: 57px;
+    line-height: 20px;
+    overflow-wrap: break-word;
+    letter-spacing: 0.03em;
+}
+
+.builts {
+    bottom: 63px;
+    position: absolute;
+    margin-top: 15px;
+    font-size: 0.65rem;
+    padding: 0;
+    display: flex;
+    justify-content: left;
+    list-style: none;
+}
+
+.builts li {
+    display: flex;
+    align-items: center;
+    padding: 3px 8px 3px 8px;
+    margin-right: 5px;
+    border-radius: 15px;
+}
+
+
+.buttons {
+    left: 25px;
+    right: 25px;
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 20px;
+}
+
+.buttons button {
+    cursor: pointer;
+    font-size: 0.8rem;
+    border-radius: 7px;
+    width: 95px;
+    height: 30px;
+    border: none;
+    color: white;
+    box-shadow: 0px 0px 11px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.buttons button:hover {
+    transform: scale(0.95);
+}
+
+.buttons button:active {
+    opacity: 0.7;
+}
+
+.moreText {
+    filter: brightness(1.6);
+    letter-spacing: 0.04em;
+    cursor: pointer;
+}
+
+.cardf:hover {
+    transform: scale(1.03);
+    filter: brightness(1.4);
+}

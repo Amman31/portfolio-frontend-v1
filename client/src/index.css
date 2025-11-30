@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap');
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
+html,
+body {
+    scroll-behavior: smooth;
+    background-color: #0f0f0f;
+    overflow-x: hidden;
+    padding: 0;
+    width: 100%;
+    margin: 0;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    /*display: none;*/
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgb(7, 181, 193);
+    transition: all 0.5s ease-in-out;
+    height: 200px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00e1ff;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f0f0f;
+}
+
+:root {
+    --swiper-pagination-color: rgb(0, 192, 245);
+    --swiper-pagination-bullet-size: 8px;
+    --swiper-pagination-bullet-width: 8px;
+    --swiper-pagination-bullet-height: 8px;
+    --swiper-pagination-bullet-inactive-color: #9774ff;
+    --swiper-pagination-bullet-inactive-opacity: 0.5;
+    --swiper-pagination-bullet-opacity: 1;
+    --swiper-pagination-bullet-horizontal-gap: 4px;
+    --swiper-pagination-bullet-vertical-gap: 6px;
+}

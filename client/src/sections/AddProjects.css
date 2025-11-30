@@ -1,0 +1,158 @@
+.addProjectRoot {
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.addProjectForm {
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 25px rgba(0, 106, 151, 0.7);
+}
+
+.inputBox {
+    position: relative;
+    width: 700px;
+}
+
+.inputBox input {
+    position: relative;
+    font-size: 1rem;
+    width: 100%;
+    height: 23px;
+    background: transparent;
+    outline: none;
+    border: none;
+    color: aliceblue;
+    box-shadow: none;
+    letter-spacing: 0.1em;
+    padding: 10px 0 5px;
+    margin-bottom: 2px;
+}
+
+.inputBox span {
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 0;
+    padding: 10px 0 5px;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+    pointer-events: none;
+    letter-spacing: 0.1em;
+    transition: 0.5s;
+}
+
+.inputBox input:valid~span,
+.inputBox input:focus~span {
+    color: #2196f3;
+    transform: translateY(-21px);
+    font-size: 0.80em;
+}
+
+.inputBox i {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: rgb(185, 191, 196);
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+}
+
+.inputBox i::before {
+    content: '';
+    position: absolute;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #1e2bba, #11aae7, #1e2bba);
+    animation: animate 2s linear infinite;
+    transition: 0.5s;
+}
+
+.inputBox input:valid~i::before,
+.inputBox input:focus~i::before {
+    left: 0;
+}
+
+@keyframes animate {
+    0% {
+        background-position-x: 0;
+    }
+
+    100% {
+        background-position-x: 700px;
+    }
+}
+
+.inputBox textarea {
+    position: relative;
+    width: 100%;
+    background: transparent;
+    outline: none;
+    border: 3px solid rgb(185, 191, 196);
+    color: aliceblue;
+    box-shadow: none;
+    padding: 10px 0 5px;
+    margin-top: 20px;
+    height: 200px;
+    margin-bottom: 2px;
+    border-radius: 3px;
+    padding: 10px 10px 10px 10px;
+    font-size: 1.2rem;
+    resize: none;
+    overflow: hidden;
+    transition: border-color 0.3s;
+}
+
+.inputBox .textareaSpan {
+    position: absolute;
+    margin-left: 15px;
+    top: 25px;
+
+}
+
+.inputBox textarea:focus,
+textarea:valid {
+    border-color: #066be8;
+}
+
+
+.inputBox textarea:valid~span,
+.inputBox textarea:focus~span {
+    border-color: #066be8;
+    color: #066be8;
+    transform: translateY(-23px);
+    font-size: 0.80em;
+    background-color: #066be8;
+    color: #00042d;
+    padding: 2px 10px 2px 10px;
+    margin-left: 0;
+}
+
+.submitBtn {
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    background: rgb(0, 177, 255);
+    background: linear-gradient(151deg, rgba(0, 177, 255, 1) 0%, rgba(0, 25, 184, 1) 100%);
+    padding: 15px 20px 15px 20px;
+    border-radius: 4px;
+    letter-spacing: 0.1rem;
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+    transition: opacity 0.3s;
+    margin-top: 30px;
+}
+
+.submitBtn:hover {
+    opacity: 0.9;
+}
+
+.submitBtn:active {
+    opacity: 0.8;
+}

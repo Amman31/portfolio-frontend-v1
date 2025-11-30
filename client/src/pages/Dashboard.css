@@ -1,0 +1,153 @@
+.dashboard-root {
+    font-family: 'Satoshi', sans-serif;
+    background: rgb(15, 14, 30);
+    background: linear-gradient();
+    display: flex;
+    letter-spacing: 0.06em;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 60px;
+    min-height: 100vh;
+}
+
+.dashboard-root p {
+    color: aliceblue;
+}
+
+.all-options-list {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.all-options-list div {
+    display: flex;
+    color: aliceblue;
+    width: 500px;
+}
+
+.all-options-list li {
+    height: 60px;
+    margin-top: 20px;
+    border-radius: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.all-options-list li:hover {
+    filter: brightness(1.4);
+    transform: scale(1.03);
+}
+
+.all-options-list li:nth-child(2n+1) {
+    background: rgb(0, 113, 113);
+    background: linear-gradient(90deg, rgb(0, 113, 113), rgb(0, 124, 82));
+}
+
+.all-options-list li:nth-child(2n+2) {
+    background: rgb(0, 75, 137);
+    background: linear-gradient(90deg, rgb(0, 75, 137), rgb(0, 0, 116));
+}
+
+.data-delete {
+    cursor: pointer;
+    border: none;
+    padding: 10px 15px 10px 15px;
+    border-radius: 4px;
+    background: rgb(98, 0, 0);
+    color: aliceblue;
+    box-shadow: 0 0 7px rgb(40, 37, 37);
+    letter-spacing: 0.1em;
+}
+
+.data-delete:hover {
+    background: rgb(73, 0, 0);
+}
+
+.data-delete:active {
+    background: rgb(88, 35, 35);
+}
+
+.option-header {
+    list-style: none;
+    padding: 0;
+}
+
+.option-header div {
+    display: flex;
+    width: 500px;
+}
+
+.option-header p {
+    color: aliceblue;
+}
+
+.option-header li {
+    background-color: rgb(28, 24, 52);
+    border: 1px solid rgba(105, 107, 133, 0.3);
+    width: 70vw;
+    height: 60px;
+    margin-top: 20px;
+    border-radius: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    transition: all 0.3s ease;
+}
+
+.addOptions-row {
+    margin: 70px 0px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    color: aliceblue;
+}
+
+.addProjectsOrSkills {
+    width: 200px;
+    height: 60px;
+    border-radius: 6px;
+    border: none;
+    letter-spacing: 0.1em;
+    background: rgb(0, 75, 137);
+    background: linear-gradient(90deg, rgb(0, 107, 170), rgb(0, 64, 161));
+    color: aliceblue;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.addProjectsOrSkills.opened {
+    background: rgb(134, 0, 0);
+}
+
+.addProjectsOrSkills:hover {
+    filter: brightness(1.2);
+}
+
+.addProjectsOrSkills:active {
+    filter: brightness(1);
+}
+
+.dashNav {
+    width: 100vw;
+    height: 70px;
+    background-color: rgb(22, 22, 46);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+@media screen and (max-width: 1570px) {
+    .all-options-list div {
+        width: 200px;
+    }
+
+    .option-header div {
+        width: 200px;
+    }
+}

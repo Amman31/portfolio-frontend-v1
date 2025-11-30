@@ -1,0 +1,109 @@
+.betweenPandC {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    min-height: 80vh;
+    background: #040519;
+    display: flex;
+    justify-content: center;
+    background: rgb(4, 4, 25);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0px 20px 0px;
+    color: rgb(185, 204, 211);
+}
+
+.betweenPandCTexts {
+    display: flex;
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    background: linear-gradient(0deg, rgb(2, 2, 27) 10%, rgba(36, 0, 181, 0.378), rgba(53, 144, 165, 0.877));
+    border-radius: 400px;
+    padding: 0px 150px 0px 150px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 550px;
+    gap: 0.2rem;
+    animation: bPAndC 3s ease-out infinite;
+}
+
+.betweenPandCTexts:nth-child(1) {
+    position: absolute;
+    filter: blur(90px);
+
+}
+
+.betweenPandC h1 {
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    opacity: 0.7;
+    font-size: 4rem;
+    margin: 0px 0px 20px 0px;
+}
+
+.betweenPandC p {
+    opacity: 0.7;
+    font-size: 1.7rem;
+    letter-spacing: 0.1rem;
+    margin: 0px;
+}
+
+@keyframes bPAndC {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .betweenPandC h1 {
+        font-size: 3rem;
+    }
+
+    .betweenPandC p {
+        font-size: 1.3rem;
+    }
+}
+
+@media screen and (max-width: 755px) {
+    .betweenPandCTexts {
+        width: 90vw;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .betweenPandC h1 {
+        font-size: 2rem;
+    }
+
+    .betweenPandC p {
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 393px) {
+    .betweenPandCTexts {
+        height: 400px;
+    }
+
+    .betweenPandC h1 {
+        font-size: 1.5rem;
+    }
+
+    .betweenPandC p {
+        font-size: 0.8rem;
+    }
+
+    .betweenPandC {
+        min-height: 50vh;
+    }
+}

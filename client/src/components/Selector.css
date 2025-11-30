@@ -1,0 +1,84 @@
+/* Test.css */
+.outerContainerSelector {
+    background: linear-gradient(90deg, #00b2df, #0048ad);
+    border-radius: 4px;
+    margin: 0;
+    z-index: 59;
+}
+
+.boxSelector {
+    margin: 2px;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdownButton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 220px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    background-color: #040519;
+    color: white;
+    transition: box-shadow 0.4s ease;
+}
+
+.dropdownButton .right-icon {
+    padding-top: 5px;
+    transition: 0.4s;
+}
+
+.dropdownButton.active {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 220px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    background-color: #040519;
+    color: white;
+    box-shadow: 0 0 20px #0048ad;
+}
+
+.dropdownButton:hover {
+    box-shadow: 0 0 20px #0048ad;
+}
+
+.items {
+    color: white;
+    backdrop-filter: blur(15px) brightness(40%) contrast(100%);
+    -webkit-backdrop-filter: blur(15px) brightness(40%) contrast(100%);
+    width: 100%;
+    z-index: 7;
+    position: absolute;
+    overflow: hidden;
+    margin: 0;
+    top: 100%;
+    max-height: 0;
+    margin-top: 7px;
+    border-radius: 4px;
+    list-style: none;
+    transition: all 0.4s ease;
+    padding: 0;
+}
+
+.items.active {
+    max-height: 1000px;
+    z-index: 50;
+}
+
+.items li {
+    z-index: 7;
+    padding: 10px 10px 10px 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.items li:hover {
+    background: linear-gradient(90deg, #0095ba, #003683);
+}

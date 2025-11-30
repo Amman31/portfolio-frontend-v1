@@ -1,0 +1,209 @@
+.navbar-root {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100vw;
+    height: 70px;
+    z-index: 9999;
+    transition: 0.3s ease;
+}
+
+.navbar-root ul {
+    font-size: 1rem;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+    list-style: none;
+}
+
+.navbar-list-elements {
+    font-family: 'Poppins', sans-serif;
+    color: rgb(199, 201, 230);
+    margin: 0px 20px 0px 20px;
+    letter-spacing: 0.09em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.navbar-list-elements:hover {
+    color: white;
+}
+
+.login-button {
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    border: none;
+    color: aliceblue;
+    background: rgb(122, 52, 236);
+    background: linear-gradient(151deg, rgb(89, 30, 185) 0%, rgb(24, 64, 195) 100%);
+    padding: 10px 25px 10px 25px;
+    border-radius: 20px;
+    letter-spacing: 0.1em;
+    transition: 0.3s ease;
+}
+
+.login-button:hover {
+    opacity: 0.8;
+}
+
+.login-button:active {
+    opacity: 1;
+}
+
+.navLeft {
+    width: 90px;
+    height: 50%;
+    margin-left: 70px;
+}
+
+.navLeft img {
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.navRight {
+    margin-right: 70px;
+}
+
+.navbar-root.sticky {
+    top: -70px;
+}
+
+.navbar-float {
+    padding-left: 15px;
+    padding-right: 15px;
+    position: fixed;
+    z-index: 9999;
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    background-color: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    border-radius: 25px;
+    transition: 0.3s ease;
+    top: -60px;
+    height: 50px;
+}
+
+.navbar-float ul {
+    font-size: 1rem;
+    margin: 0;
+    display: flex;
+    padding-left: 0;
+    list-style: none;
+}
+
+.navbar-float .navbar-list-elements {
+    color: aliceblue;
+    transition: 0.3s ease;
+}
+
+.navbar-float .navbar-list-elements:hover {
+    color: rgb(154, 154, 156);
+}
+
+.navbar-float.sticky {
+    top: 10px;
+}
+
+
+.navbar-float-mobile {
+    position: fixed;
+    z-index: 9999;
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    background-color: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 32px;
+    display: flex;
+    width: 95vw;
+    align-items: center;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    bottom: -60px;
+    height: 60px;
+}
+
+.navbar-float-mobile ul {
+    font-size: 1rem;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.navbar-float-mobile .navbar-list-elements {
+    color: aliceblue;
+    transition: 0.3s ease;
+}
+
+.navbar-float-mobile .navbar-list-elements:hover {
+    color: rgb(154, 154, 156);
+}
+
+.navbar-float-mobile.sticky {
+    bottom: 10px;
+}
+
+.navbar-list-elements-m {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 23px;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.navbar-list-elements-m p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.6rem;
+    color: aliceblue;
+    margin: 0px 20px 0px 20px;
+    letter-spacing: 0.09em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.navbar-list-elements-m:active {
+    opacity: 0.8;
+}
+
+@media screen and (max-width: 845px) {
+    .navMiddle {
+        display: none;
+    }
+
+    .navRight {
+        margin-right: 20px;
+    }
+
+    .navLeft {
+        margin-left: 20px;
+    }
+
+    .login-button {
+        transform: scale(0.7);
+    }
+
+    .navLeft img {
+        transform: scale(0.8);
+    }
+}
+
+@media screen and (max-width: 440px) {
+    .navbar-list-elements-m {
+        transform: scale(0.8);
+    }
+}
+
+a {
+    text-decoration: none;
+}

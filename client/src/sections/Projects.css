@@ -1,0 +1,136 @@
+#projectsSection {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    background: url('../assets/project-background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 70px 0px 100px 0px;
+}
+
+.selectionRow {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+}
+
+#projectsSection h3 {
+    font-family: 'Poppins', sans-serif;
+    margin-top: 150px;
+    margin-bottom: 0;
+    color: rgba(236, 200, 232, 0.649);
+}
+
+.imagePopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* Semi-transparent black background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popupImage {
+    position: fixed;
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.closeButton {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    cursor: pointer;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    transition: color 0.1s ease;
+}
+
+.closeButton:hover {
+    color: red;
+}
+
+.descriptionPopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    color: rgb(227, 209, 230);
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.descriptionPopupTextBox {
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 500px;
+    height: 600px;
+    overflow-wrap: break-word;
+    overflow-y: auto;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    background-color: rgba(0, 102, 255, 0.141);
+    border: 1px solid #51a9fc;
+    padding: 40px;
+    padding-left: 45px;
+    font-family: 'Space Grotesk', sans-serif;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    line-height: 2.1rem;
+    letter-spacing: 0.02em;
+    box-sizing: border-box;
+}
+
+.loaderProjects {
+    margin-top: 130px;
+}
+
+.projects-h3 {
+    margin-top: 230px;
+}
+
+.videoPopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* Semi-transparent black background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 850px) {
+    .selectionRow {
+        flex-direction: column;
+        margin-bottom: 30px;
+        margin-top: 30px;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .selectionRow {
+        margin-bottom: 0px;
+    }
+}
